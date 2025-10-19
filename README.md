@@ -18,7 +18,7 @@ It simulates multiple email accounts, real-time email data, and supports filteri
 
 ### 🧩 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/<your-username>/reachinbox-onebox-backend.git
+git https://github.com/samba38/ReachIndoxBackend.git
 cd reachinbox-onebox-backend
 
 ⚙️ 2️⃣ Install Dependencies 
